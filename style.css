@@ -1,0 +1,56 @@
+.container {
+
+    border: 2px solid #234c70;
+    border-radius: 15px;
+    padding:2px;
+    margin:0;
+    width: 90%;
+}
+
+h1 {
+    background-color: #102f55;
+    color: white;
+    padding:20px;
+    margin: 0;
+    border-radius: 10px;
+    font-size: 30px;
+}
+
+p {
+    color: #555;   
+}
+
+table {
+    width: 85%;
+    margin: auto;
+    border-collapse: collapse;
+
+}
+
+th {
+    background-color: #1769aa;
+    color: white;
+    padding: 12px;
+    text-align: left;
+    font-size: 16px;
+}
+
+td {
+    border: 2px solid #91abc2;
+    padding: 12px;
+    text-align: left;
+    font-size: 14px;
+    color: #20354a;
+}
+
+tr:nth-child(even) {
+    background-color: #e8f2fa;
+}
+
+tr:nth-child(odd) {
+    background-color: #f7fbfd;
+}
+
+.theory {
+    background-color: #e3f0fa;
+}
